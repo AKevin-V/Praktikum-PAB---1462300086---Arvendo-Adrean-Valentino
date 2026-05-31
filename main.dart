@@ -1,4 +1,5 @@
 import 'package:flutter/material.dart';
+import 'halaman awal.dart';
 
 void main() {
   runApp(const MyApp());
@@ -84,7 +85,13 @@ class TugasPabScreen extends StatelessWidget {
                     elevation: 0,
                   ),
                   onPressed: () {
-                    // Aksi saat tombol ditekan
+                    Navigator.push(
+                      context,
+                      MaterialPageRoute(
+                        builder: (context) => const PetSelectionPage(),
+                        settings: const RouteSettings(name: '/selection'),
+                      ),
+                    );
                   },
                   child: const Text(
                     'Masuk',
